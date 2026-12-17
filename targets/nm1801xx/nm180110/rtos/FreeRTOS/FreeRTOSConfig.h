@@ -156,6 +156,11 @@ extern void am_freertos_wakeup(uint32_t);
 #define configCTIMER_CLOCK                        AM_HAL_CTIMER_XT_32_768KHZ
 #endif
 
+/* Overridding the macro to fix the 32-bit overflow */
+#ifndef pdMS_TO_TICKS
+    #define pdMS_TO_TICKS( xTimeInMs )    ( ( TickType_t ) ( ( ( uint64_t ) ( xTimeInMs ) * ( TickType_t ) configTICK_RATE_HZ ) / ( TickType_t ) 1000U ) )
+#endif
+
 #ifdef __cplusplus
 }
 #endif

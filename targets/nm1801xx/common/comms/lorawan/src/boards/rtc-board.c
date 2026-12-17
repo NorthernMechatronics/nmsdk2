@@ -194,7 +194,7 @@ void RtcStartAlarm(uint32_t timeout)
 
     RtcTimerContext.Running     = true;
     am_hal_stimer_compare_delta_set(2, relative);
-    am_hal_stimer_compare_delta_set(3, relative+1);
+    am_hal_stimer_compare_delta_set(3, relative+2);
 
     am_hal_stimer_int_enable(AM_HAL_STIMER_INT_COMPAREC);
     am_hal_stimer_int_enable(AM_HAL_STIMER_INT_COMPARED);

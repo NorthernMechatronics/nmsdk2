@@ -39,7 +39,7 @@ extern "C"
 
 #define NM_SDK_VERSION_MAJ  2
 #define NM_SDK_VERSION_MIN  5
-#define NM_SDK_VERSION_REV  2
+#define NM_SDK_VERSION_REV  3
 
 extern const char nm_sdk_version[];
 
